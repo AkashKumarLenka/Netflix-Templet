@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            background-color: gainsboro;
+            height: 400px;
+            width: 350px;
+            padding: 10px;
+            border-radius: 30px;
+            margin-left:50px;
+        }
+        button{
+            background-color: blue;
+            padding: 5px;
+            margin: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        
+        <dl>
+             <dt>User Id:</dt> 
+             <dd><input type="text" autofocus placeholder="Enter in lower case" name="username" size="35" required></dd>
+             <dt>Password:</dt>
+             <dd><input type="password" value="Admin@123" disabled size="35"></dd>
+             <dt>E-mail Id:</dt>
+             <dd><input type="email" name="email" size="35"></dd>
+             <dt>Phone No:</dt>
+             <dd><input type="text" maxlength="10" required size="35"></dd>
+             <dt>Choose The TV</dt>
+             <dd><input type="text" name="search" list="product" size="35">
+             <datalist id="product">
+                <option value="Samsung TV"></option>
+                <option value="Apple TV"></option>
+                <option value="Sansui TV"></option>
+                <option value="LG TV"></option>
+                <option value="Panasonic TV"></option>
+                <option value="Xiome TV"></option>
+             </datalist>
+             </dd>
+             <dt>Website:</dt>
+             <dd><input type="url" name="url" placeholder="e.g http://WWW.Example.in" size="35" required></dd>
+             <dt>Country:</dt>
+             <dd><input type="text" value="India" readonly size="35"></dd>
+             <dt>Age:</dt>
+             <dd><input type="number" placeholder="Enter 2 digit only" maxlength="2" required size="35"></dd>
+            <button type="submit">Submit</button>
+            
+            <button type="reset">Reset</button>
+       </dl> 
+    </form>
+</body>
+</html>

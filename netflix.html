@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-image: url("./images/Netflix-banner.jpg");
+            background-attachment: fixed;
+              background-size: cover;
+        }
+        .shade {
+            background-color: rgba(0, 0, 0, 0.6);
+            margin: -10px;
+        }
+        header {
+            color: white;
+            padding: 50px 150px 40px 150px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            font-family: Arial;
+            align-items: center;
+        }
+        .brand-name {
+            height: 50px;
+            width: 200px;
+
+        }
+        .language {
+            border: 1px solid rgb(238, 237, 237);
+            padding: 5px;
+            width: 120px;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+            border-radius: 5px;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        .btn-signin {
+            background-color: red;
+            color: white;
+            padding: 5px;
+            border-radius: 5px;
+            text-align: center;
+            width: 80px;
+            margin-left: 15px;
+        }
+        .shortcuts {
+            display: flex;
+            flex-direction: row;
+        }
+        article {
+            text-align: center;
+            margin-top: 50px;
+            color: white;
+            font-family: Arial;
+        }
+        .article-title {
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .article-subtitle {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+        .main-title {
+            margin-bottom: 15px;
+        }
+        .email {
+            border-radius: 5px;
+            width: 350px;
+            background-color: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgb(146, 145, 145);
+            padding: 15px;
+            text-align: left;
+            color: gray;
+        }
+        .btn-start {
+            border-radius: 5px;
+            width: 150px;
+            background-color: red;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-left: 20px;
+        }
+        .form {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+        .faqs {
+            color: White;
+            margin-top: 100px;
+            font-family: Arial;
+            padding-left: 200px;
+            padding-right: 200px;
+            
+        }
+        .faq-title {
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .question {
+            border: 1px solid rgba(85, 85, 85, 0.674);
+            padding: 20px;
+            font-size: 25px;
+            margin-bottom: 20px;
+            background-color: rgba(38, 37, 37, 0.664);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        footer {
+            color: white;
+            margin-top: 100px;
+            padding-left: 100px;
+            padding-right: 100px;
+            font-family: Arial;
+            font-size: 18px;
+            color: rgb(214, 213, 213);
+        }
+        .row-1 {
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .row-2 {
+            display: grid;
+            grid-template-columns: 3fr 3fr 3fr 3fr;
+            margin-bottom: 50px;
+            font-size: 16px;
+        }
+        .row-2 span {
+            display: block;
+            margin-bottom: 15px;
+            margin-top: 15px;
+        }
+        .row-3 {
+            margin-bottom: 40px;
+        }
+        .row-4 {
+            margin-bottom: 40px;
+        }
+        .row-5 {
+            font-size: 12px;
+        }
+        .trending {
+            color: white;
+            padding-left: 100px;
+            padding-right: 50px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-family: Arial;
+        }
+        .trending-title {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: Arial;
+             color: white;
+            padding-left: 70px;
+            padding-right: 200px;
+            margin-top: 190px;
+            margin-bottom: 0px;
+            font-family: Arial;
+        }
+        .trend-card {
+            width: 170px;
+            height: 300px;
+            margin: 10px;
+            position: relative;
+        }
+        .trends-container {
+            display: grid;
+            grid-template-columns: 2fr 2fr 2fr 2fr 2fr 2fr ;
+        }
+        .pic-1 {
+            background-image: url("./images/pic1.jpg");
+            background-size: cover;
+            border-radius: 15px;
+             border:2px solid white;
+        }
+        .pic-2 {
+            background-image: url("./images/pic2.jpg");
+            background-size: cover;
+            border-radius: 15px;
+             border:2px solid white;
+        }
+        .pic-3 {
+            background-image: url("./images/pic3.jpg");
+            background-size: cover;
+            border-radius: 15px;
+             border:2px solid white;
+        }
+        .pic-4 {
+            background-image: url("./images/pic4.jpg");
+            background-size: cover;
+            border-radius: 15px;
+             border:2px solid white;
+        }
+        .pic-5 {
+            background-image: url("./images/pic5.jpg");
+            background-size: cover;
+            border-radius: 15px;
+             border:2px solid white;
+        }
+        .pic-6 {
+            background-image: url("./images/pic7.jpg");
+            background-size: cover;
+            border-radius: 15px;
+            border:2px solid white;
+        }
+       
+        .number {
+            font-size: 100px;
+            color: white;
+            font-family: Arial;
+            text-shadow: 2px 2px 2px black;
+            font-weight: bold;
+            position: absolute;
+            left: -25px;
+            bottom: 10px;
+        }
+        .reasons {
+    
+            margin-bottom: 50px;
+            font-family: Arial;
+            padding-left: 100px;
+            padding: 140px;
+            color: white;
+        }
+        .reasons-title {
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .reason-card {
+            margin: 10px;
+            padding: 20px;
+            background-image: linear-gradient(rgb(49, 3, 95),rgb(52, 50, 50));
+            height: 250px;
+            width: 250px;
+            border-radius: 25px;
+            border:2px solid black;
+            position: relative;
+        }
+        .reason-container {
+            display: grid;
+            grid-template-columns: 3fr 3fr 3fr 3fr;
+          
+        }
+         .reason-title {
+            font-weight: bold;
+            font-size: 22px;
+            margin-left: 10px;
+            text-align: center;
+         }
+         .reason-text {
+            color: rgb(194, 189, 189);
+            font-size: 15px;
+            padding-left: 15px;
+            padding-right: 10px;
+            align-items: center;
+    
+         }
+         .reason-icon img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            position: absolute;
+            bottom: 15px;
+            right: 15px; 
+         }
+         .goto{
+            color: white;
+            size: 15px;
+            margin-left: 50%;
+            text-decoration: none;
+         }
+         .tel{
+            color: white;
+            text-decoration: none;
+         }
+         .trend-card:hover{
+            transform: scale(1.07);
+         }
+         .login{
+            font-family: arial;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+         }
+         .btn-start:hover{
+           background-color: rgb(197, 11, 11);
+         }
+    </style>
+</head>
+<body>
+    <div class="shade">
+        <header>
+            <div>
+                <img class="brand-name" src="./fav-icons/netflix-brand-icon.png" id="brand-name">
+            </div>
+            <div class="shortcuts">
+                <div class="language">
+                    <span class="bi bi-translate"> English</span>
+                    <span class="bi bi-caret-down-fill"></span>
+                </div>
+                <div class="btn-signin">
+                    Sign In
+                </div>
+            </div>
+        </header>
+        <article>
+            <div class="article-title">In the mood for great<br>entertainment?</div>
+            <div class="article-subtitle"> Starts at ₹149. Cancel at any time. </div>
+            <main>
+                <div class="main-title">
+                    Ready to watch? Enter your email to create or restart your membership.
+                </div>
+                <div class="form">
+                    <div class="email"> Email Address</div>
+                    <div class="btn-start"> Get Started <span class="bi bi-chevron-right"></span> </div>
+                </div>
+            </main>
+        </article>
+        <div class="trending-title">Trending Now</div>
+        <section class="trending">
+            <div class="trends-container">
+                <div class="trend-card pic-1">
+                    <div class="number">1</div>
+                </div>
+                <div class="trend-card pic-2">
+                    <div class="number">2</div>
+                </div>
+                <div class="trend-card pic-3">
+                    <div class="number">3</div>
+                </div>
+                <div class="trend-card pic-4">
+                    <div class="number">4</div>
+                </div>
+                <div class="trend-card pic-5">
+                    <div class="number">5</div>
+                </div>
+                <div class="trend-card pic-6">
+                    <div class="number">6</div>
+                </div>
+            </div>
+        </section>
+        <section class="reasons">
+            <div class="reasons-title">More reasons to join</div>
+            <div class="reason-container">
+                <div class="reason-card">
+                    <span class="reason-title">Enjoy on your TV</span>
+                    <span class="reason-text"><p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p></span>
+                    <span class="reason-icon"><img src="./fav-icons/tv-icon.png" alt="home"></span>
+
+                </div>
+                <div class="reason-card">
+                    <span class="reason-title">Download offline</span>
+                    <span class="reason-text"><p>Save your favourites easily and always have something to watch.</p></span>
+                    <span class="reason-icon"><img src="./fav-icons/download-icon.png" alt="download"></span>
+
+                </div>
+                <div class="reason-card">
+                    <span class="reason-title">Watch everywhere</span>
+                    <span class="reason-text"><p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p></span>
+                    <span class="reason-icon"><img src="./fav-icons/binocular-icon.png"alt="watch"></span>
+
+                </div>
+                <div class="reason-card">
+                    <span class="reason-title">Create profiles for kids</span>
+                    <span class="reason-text"><p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership</p></span>
+                    <span class="reason-icon"><img src="./fav-icons/smile-icon.png" alt="kids"></span>
+                    </div>
+            </div>
+        </section>
+        <section class="faqs">
+            <div class="faq-title">Frequently Asked Questions</div>
+            <div class="question">
+                <span>What is Netflix?</span>
+                <span class="bi bi-plus-lg"></span>
+            </div>
+            <div class="question">
+                <span>How much does Netflix Cost?</span>
+                <span class="bi bi-plus-lg"></span>
+            </div>
+            <div class="question">
+                <span>Where can I watch?</span>
+                <span class="bi bi-plus-lg"></span>
+            </div>
+            <div class="question">
+                <span>How do I cancel?</span>
+                <span class="bi bi-plus-lg"></span>
+            </div>
+        </section>
+
+
+
+         <div class="login">
+                    <div class="email"> Email Address</div>
+                    <div class="btn-start"> Get Started <span class="bi bi-chevron-right"></span> </div>
+                </div>
+        <footer>
+            <div class="row-1">
+                <address>
+                    Questions? Call<a class="tel" href="tel:000-800-040-1843"> 000-800-040-1843</a>
+                </address>
+            </div>
+            <div class="row-2">
+                <div>
+                    <span>FAQ</span>
+                    <span>Investor Relations</span>
+                    <span>Privacy</span>
+                    <span>Speed Test</span>
+                </div>
+                <div>
+                    <span>Help Center</span>
+                    <span>Jobs</span>
+                    <span>Cookie Preferences</span>
+                    <span>Legal Notices</span>
+                </div>
+                <div>
+                    <span>Account</span>
+                    <span>Ways to Watch</span>
+                    <span>Corporate Information</span>
+                    <span>Only On Netflix</span>
+                </div>
+                <div>
+                    <span>Media Center</span>
+                    <span>Terms of Use</span>
+                    <span>Contact Us</span>
+                </div>
+            </div>
+            <div class="row-3">
+                <div class="language">
+                    <span class="bi bi-translate"> English</span>
+                    <span class="bi bi-caret-down-fill"></span>
+                </div>
+            </div>
+            <div class="row-4">
+                Netflix India
+            </div>
+            <div class="row-5">
+                This page is protected by Google reCAPTCHA to ensure you're not a bot.
+                
+            </div>
+        </footer>
+            <a class="goto" href="#brand-name">Go to Top </a>
+
+    </div>
+</body>
+</html>
